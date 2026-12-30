@@ -1,5 +1,7 @@
 # Orion Data Systems Analysis Report
 
+![Header Image](header_image.jpeg)
+
 ## Executive Summary
 An exploratory workforce analysis was conducted on Orion Data Systems' HR dataset in MySQL (capstone schema), answering eight business questions on headcount distribution, compensation levels and salary bands, country-level department and payroll footprint, high earners, high-paying job roles, and unassigned job roles.
 
@@ -24,6 +26,40 @@ Four tables in the capstone schema were used:
 - **departments:** department_id, department_name, manager_id, location_id
 - **jobs:** job_id, job_title, min_salary, max_salary
 - **countries:** country_id, country_name, region
+
+## Data Preview
+### employees
+| employee_id | emp_name | job_id | salary | department_id | country_id |
+| --- | --- | --- | --- | --- | --- |
+| 100 | Steven King | AD_PRES | 24000 | 90 | ... |
+| 101 | Neena Kochhar | AD_VP | 17000 | 90 | ... |
+| 102 | Lex De Haan | AD_VP | 17000 | 90 | ... |
+
+### departments
+| department_id | department_name | manager_id | location_id |
+| --- | --- | --- | --- | --- |
+| 10 | Administration | ... | ... |
+| 20 | Marketing | ... | ... |
+| 50 | Shipping | ... | ... |
+| 80 | Sales | ... | ... |
+| 90 | Executive | ... | ... |
+
+### jobs
+| job_id | job_title | min_salary | max_salary |
+| --- | --- | --- | --- |
+| AD_PRES | President | ... | ... |
+| AD_VP | Administration Vice President | ... | ... |
+| MK_MAN | Marketing Manager | ... | ... |
+| SA_MAN | Sales Manager | ... | ... |
+
+### countries
+| country_id | country_name | region |
+| --- | --- | --- |
+| CH | Switzerland | ... |
+| IT | Italy | ... |
+| IL | Israel | ... |
+| AR | Argentina | ... |
+| CN | China | ... |
 
 ## Approach
 - Inspected all four tables before analysis
