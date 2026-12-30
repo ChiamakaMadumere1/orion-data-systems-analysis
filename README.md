@@ -1,4 +1,4 @@
-# Orion Data Systems: Workforce Analytics Using MySQL
+# Orion Data Systems Analysis Report
 
 ## Executive Summary
 An exploratory workforce analysis was conducted on Orion Data Systems' HR dataset in MySQL (capstone schema), answering eight business questions on headcount distribution, compensation levels and salary bands, country-level department and payroll footprint, high earners, high-paying job roles, and unassigned job roles.
